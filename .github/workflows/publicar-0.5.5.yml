@@ -39,13 +39,12 @@ jobs:
           gh release create v0.5.5 -R "$GITHUB_REPOSITORY" --target main --latest \
             --title "R36S PORT HUB 0.5.5 BETA" --notes-file NOTAS.md \
             R36S-PORT-HUB-update.zip R36S-PORT-HUB.zip
-      - name: Atualizar o update.json do main e limpar
+      - name: Atualizar o update.json do main
         if: steps.chk.outputs.go == '1'
         run: |
           git clone --depth 1 "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" main
           cp rel/release-0.5.5/update.json main/update.json
           cd main
-          git rm -q --ignore-unmatch .github/workflows/publicar-0.5.5.yml
           git add update.json
           git -c user.name="R36S PORT HUB" -c user.email="r36s-port-hub@users.noreply.github.com" \
             commit -m "Atualização 0.5.5 BETA (update.json)"
