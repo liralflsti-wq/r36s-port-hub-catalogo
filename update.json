@@ -1,10 +1,10 @@
 {
-  "version": "0.5.4",
-  "version_label": "0.5.4 BETA",
-  "date": "2026-11-16",
+  "version": "0.5.5",
+  "version_label": "0.5.5 BETA",
+  "date": "2026-11-29",
   "url": "https://github.com/liralflsti-wq/r36s-port-hub-catalogo/releases/latest/download/R36S-PORT-HUB-update.zip",
-  "size": 11361209,
-  "sha256": "048650c771c463b58f44e2e4860c2bd14e4c42d13516c4cd3d9d225588861a8a",
+  "size": 16569164,
+  "sha256": "b387c640a779debae172dccb94957e60545e2fe8ac3ac6bf223ac54faefccd79",
   "min_version": "0.4",
-  "notes": "Senha nos arquivos compactados, arquivos TAR e em partes, ports na fila, ordem A-Z/Recentes e FN no teste de controles.\n* Arquivos com senha: o hub tenta abrir sem senha, depois com as senhas dos grupos de ports e com as suas (arquivo senhas.txt), e também deixa digitar a senha no console. As senhas não vão para o log nem para o Reportar problema.\n* Suporte a arquivos TAR (.tar, .tar.gz, .tar.xz e outros) no Gerenciador de arquivos.\n* Arquivos em partes (part1.rar, .7z.001, .zip com .z01...): instalar qualquer parte usa a primeira, como no PC; ao excluir, todas as partes saem juntas.\n* Ports na fila: compactados copiados para a pasta de ports (ex.: baixados do Telegram) aparecem em Meus Ports com o atalho Instalar.\n* Ordem A-Z ou Recentes nas listas de ports.\n* Botão FN no teste de controles."
+  "notes": "Perfil completo, espanhol, conquistas em carrossel, tempo de jogo, fontes, resolução da tela e novo primeiro acesso\n* Primeiro acesso: idioma, nome do perfil, aniversário e depois o aviso importante.\n* Novo idioma: Español. Idiomas: Português (Brasil), English e Español.\n* Meu perfil: foto de perfil (avatares online, só baixa o que você aplicar), aniversário e tempo de jogo com tela própria de ranking.\n* Conquistas em carrossel: carta no centro e painel com nome, descrição, raridade, data e número.\n* Detalhes do port instalado: Iniciar, Desinstalar, Reinstalar e Voltar, com o tempo de jogo do port.\n* Aparência: 6 fontes de texto e escolha da resolução da tela (volta sozinha para a anterior se não for compatível).\n* O hub reconhece o console (R36S, R36H, R36 Ultra, R36 Max, RG CubeXX, RG35XX, X55, RGB30 e outros) e usa a resolução da tela dele.\n* Cartas novas: Feliz aniversário, tempo de jogo (1 h, 10 h e 50 h) e uma carta secreta...\n* Nexo com gestos novos: aponta para a tela, apresenta, comemora, faz sim e não com a cabeça e dá de ombros. Também comenta suas partidas.\n* Escolha da pasta dos ports para outros sistemas (muOS, Knulli, ROCKNIX).\n* Catálogo mais resistente: tenta outros endereços e mostra o motivo quando não carrega.\n* Instalação de ZIP corrigida no Powkiddy X55.\n* Teste de controles: segure B por 3 s para voltar.\n* Mãos do Nexo na posição certa e troca de fala mais rápida."
 }
